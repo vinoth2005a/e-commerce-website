@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nastra
+
+    </title>
+    
+
+
+    <!--my css-->
+    <link rel="stylesheet" href="style.css">
+
+    <!--google font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<!--font Awesome-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+   
+    
+
+  
+
+
+    <!-- navbar -->
+     <nav class="navbar">
+        <h1>Nostra</h1>
+        
+        <div class="navbar-links" >  
+            <p class="navbar-link"><a href="index.html">Home</a></p>
+            <p class="navbar-link"><a href="collection.html">Collection</a></p>
+            <p class="navbar-link"><a href="contact.html">Contact</a></p>
+        </div>
+        <div class="navbar-menu-toggle" onclick="showNavbar()">
+            <i class="fa-solid fa-bars">    </i>
+        </div>
+         </nav> 
+
+         
+         <!--side navbar-->
+         <div class="side-navbar">
+            <p style="text-align: right;" onclick="closeNavbar()">
+                <i class ="fa-solid fa-xmark"></i>
+            </p>
+            <div class="side-navbar-links">
+                 <p  class="side-navbar-link" style="color: rgb(230, 233, 236);"> <a href="index.html">Home</a></p>
+            <p  class="side-navbar-link" style="color: rgb(230, 233, 236);"> <a href="collection.html">Collection</a></p>
+            <p  class="side-navbar-link" style="color: rgb(230, 233, 236);"> <a href="contact.html">Contact</a></p>
+            </div>
+
+           </div>
+
+        <!--Contact Section-->
+        
+  <div class="contact-container">
+    <h2>Contact Us</h2>
+    <form id="contactForm" onsubmit="return handleSubmit(event)">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" required />
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <button type="submit" style="background-color: rgb(21, 66, 90);">Send Message</button>
+      </div>
+
+      <div class="success-message" id="successMessage"></div>
+    </form>
+  </div>
+  
+
+
+
+    <script>
+    function handleSubmit(event) {
+      event.preventDefault();
+      document.getElementById('successMessage').textContent =
+        "Thank you! Your message has been sent.";
+      document.getElementById('contactForm').reset();
+      return false;
+    }
+  </script>
+
+
+        <!--footer-->
+
+        <div class="footer">
+            <div class="footer-container" >
+                <div class="footer-box">
+                    <h2 class="headingtext"  style="color: #fff;">Nostra</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Qui magnam sunt voluptatum ex, odit minima, cumque mollitia voluptas aspernatur sed commodi quo quia omnis facere quibusdam obcaecati consequatur error vel.</p>
+                <div class="footer-icon-container" style="color: white; padding: 10px; align-items: center;">
+                    <i class="fa-brands fa-facebook" ></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                   
+                </div>
+                </div>
+            </div>
+            <p style="align-items: center;">@ 2024 Nastra.com</p>
+        </div>
+           
+
+
+          <!--my js-->
+           <script src="index.js"></script>
+</body>
+</html>
